@@ -1,0 +1,23 @@
+From: security@micros0ft-example.test
+To: employee@example.org
+Reply-To: support@different-example.test
+Subject: Urgent Account Verification
+Date: Mon, 21 Dec 2026 10:30:00 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+Authentication-Results: mail.example.org; spf=fail; dkim=fail; dmarc=fail
+
+Dear Employee,
+
+Your account requires immediate verification.
+
+Please visit:
+http://login-micros0ft.example.test/verify
+
+For additional information, visit:
+https://account-security.example.test/login
+
+Additional server information: 192.0.2.10
+
+Regards,
+Security Team

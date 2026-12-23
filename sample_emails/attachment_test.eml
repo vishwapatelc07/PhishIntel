@@ -1,0 +1,21 @@
+From: security@example.test
+To: employee@example.org
+Subject: Sample Attachment Test
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4398682860553988650=="
+
+--===============4398682860553988650==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This is a synthetic email for attachment testing.
+
+--===============4398682860553988650==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="sample.txt"
+MIME-Version: 1.0
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHRlc3QgYXR0YWNobWVudC4=
+
+--===============4398682860553988650==--

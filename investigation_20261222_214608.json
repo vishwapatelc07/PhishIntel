@@ -1,0 +1,98 @@
+{
+    "investigation_date": "2026-12-22T21:46:08.514325",
+    "email_information": {
+        "sender": "security@micros0ft-example.test",
+        "recipient": "employee@example.org",
+        "subject": "Urgent Account Verification",
+        "reply_to": "support@different-example.test",
+        "date": "Mon, 21 Dec 2026 10:30:00 +0530"
+    },
+    "indicators": {
+        "urls": [
+            "http://login-micros0ft.example.test/verify",
+            "https://account-security.example.test/login"
+        ],
+        "domains": [
+            "account-security.example.test",
+            "login-micros0ft.example.test"
+        ],
+        "ips": [
+            "192.0.2.10"
+        ]
+    },
+    "header_analysis": {
+        "authentication": {
+            "SPF": "fail",
+            "DKIM": "fail",
+            "DMARC": "fail"
+        },
+        "sender": "security@micros0ft-example.test",
+        "reply_to": "support@different-example.test",
+        "reply_to_mismatch": true
+    },
+    "attachment_analysis": [],
+    "threat_intelligence": {
+        "virustotal": [
+            {
+                "status": "not_found",
+                "message": "Indicator not found in VirusTotal"
+            },
+            {
+                "status": "success",
+                "indicator": "192.0.2.10",
+                "type": "ip",
+                "malicious": 0,
+                "suspicious": 0,
+                "harmless": 55,
+                "undetected": 37,
+                "reputation": 0
+            }
+        ],
+        "urlhaus": [
+            {
+                "status": "not_found",
+                "message": "URL not found in URLhaus"
+            }
+        ],
+        "abuseipdb": [
+            {
+                "status": "skipped",
+                "message": "Non-public IP address; external lookup skipped"
+            }
+        ]
+    },
+    "risk_assessment": {
+        "risk_score": 45,
+        "risk_level": "Medium",
+        "total_findings": 4,
+        "findings": [
+            {
+                "category": "Sender",
+                "description": "Sender and Reply-To addresses do not match",
+                "points": 15,
+                "evidence": {
+                    "sender": "security@micros0ft-example.test",
+                    "reply_to": "support@different-example.test"
+                }
+            },
+            {
+                "category": "Authentication",
+                "description": "SPF authentication reported failure",
+                "points": 10,
+                "evidence": "SPF: fail"
+            },
+            {
+                "category": "Authentication",
+                "description": "DKIM authentication reported failure",
+                "points": 10,
+                "evidence": "DKIM: fail"
+            },
+            {
+                "category": "Authentication",
+                "description": "DMARC authentication reported failure",
+                "points": 10,
+                "evidence": "DMARC: fail"
+            }
+        ]
+    }
+}
