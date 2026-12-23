@@ -1,7 +1,7 @@
 # 🛡️ PhishIntel
 ### Phishing Email Investigation & Threat Intelligence Platform
 
-## 📌 Project Overview
+## Project Overview
 
 PhishIntel is a Python-based cybersecurity project designed to investigate suspicious emails and identify potential phishing indicators.
 
@@ -9,7 +9,7 @@ The platform analyzes email headers, extracts URLs, domains and IP addresses, ex
 
 It provides a multi-page Streamlit dashboard where users can upload `.eml` files, view investigation results, assess email risk and download JSON reports.
 
-## ✨ Key Features
+## Key Features
 
 - **Email Parsing:** Extracts sender, recipient, subject, date and email content.
 - **IOC Extraction:** Identifies URLs, domains and IP addresses.
@@ -20,7 +20,7 @@ It provides a multi-page Streamlit dashboard where users can upload `.eml` files
 - **Interactive Dashboard:** Provides separate Overview, Investigation, Email Analysis and IOC Analysis pages.
 - **JSON Reporting:** Generates downloadable investigation reports.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -34,7 +34,7 @@ It provides a multi-page Streamlit dashboard where users can upload `.eml` files
 | SHA-256 | Attachment hashing |
 | JSON | Investigation report storage |
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 PhishIntel/
@@ -63,7 +63,7 @@ PhishIntel/
 └── .gitignore
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the repository
 
@@ -116,7 +116,7 @@ Open the local dashboard:
 http://localhost:8501
 ```
 
-## 🔍 How PhishIntel Works
+##  How PhishIntel Works
 
 1. Upload an email file in `.eml` format.
 2. Extract email information using the email parser.
@@ -128,7 +128,7 @@ http://localhost:8501
 8. Display results through the Streamlit dashboard.
 9. Download the investigation report in JSON format.
 
-## 📊 Risk Assessment
+##  Risk Assessment
 
 PhishIntel uses predefined weights to calculate a risk score between 0 and 100.
 
@@ -141,9 +141,9 @@ PhishIntel uses predefined weights to calculate a risk score between 0 and 100.
 
 These are project-defined heuristic thresholds and do not represent standardized industry classifications or the probability of an attack.
 
-## 📸 Dashboard Screenshots
+##  Dashboard Screenshots
 
-Screenshots of the following sections will be added:
+Screenshots of the following sections:
 
 - Overview Dashboard
 - Email Investigation
@@ -151,7 +151,7 @@ Screenshots of the following sections will be added:
 - IOC Analysis
 - Investigation Results
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Machine-learning-based phishing email classification.
 - Enhanced attachment analysis.
@@ -159,7 +159,7 @@ Screenshots of the following sections will be added:
 - Investigation history and database storage.
 - Advanced dashboard visualizations.
 
-## ⚠️ Disclaimer
+##  Note
 
 This project is developed for educational and defensive cybersecurity purposes.
 
